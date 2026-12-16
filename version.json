@@ -1,11 +1,11 @@
 {
-  "versionCode": 48,
-  "versionName": "1.47",
+  "versionCode": 49,
+  "versionName": "1.48",
   "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html",
-  "htmlMd5": "dc3522042abf78c7caec7145446e61b8",
+  "htmlMd5": "e70416d12b43515e3266016445998e1e",
   "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk",
-  "apkMd5": "5af99b0f86e1e0edc2a65c7cf27e4d20",
-  "notes": "修复3D袋口被木框遮住，只看到半个袋口",
+  "apkMd5": "3f0956f384bd63a593887ae1b1396fb6",
+  "notes": "加载页换宣传图：HuaPu台球大图+进度条",
   "minShellCode": 1,
-  "forceApk": false
+  "forceApk": true
 }
