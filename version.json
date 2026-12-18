@@ -1,11 +1,11 @@
 {
-  "versionCode": 55,
-  "versionName": "1.54",
-  "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html?v=55",
-  "htmlMd5": "4a8b338058a278bcadd977fc5337b782",
-  "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk?v=55",
-  "apkMd5": "356795b7d8361be6efcd49a402cfdc0d",
-  "notes": "2D台球世界式写实、3D袋口齐平皮圈、白球6红点",
+  "versionCode": 56,
+  "versionName": "1.55",
+  "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html?v=56",
+  "htmlMd5": "f66a2bfd0fca8888a00182f4276ea96a",
+  "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk?v=56",
+  "apkMd5": "c97d8a5a59f4f9211c53a77bd863b39e",
+  "notes": "2D正俯视去圆光、3D袋口平贴皮圈、去摆球位深绿圆圈印",
   "minShellCode": 1,
   "forceApk": false
 }
