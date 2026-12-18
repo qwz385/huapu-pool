@@ -1,11 +1,11 @@
 {
-  "versionCode": 56,
-  "versionName": "1.55",
-  "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html?v=56",
-  "htmlMd5": "f66a2bfd0fca8888a00182f4276ea96a",
-  "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk?v=56",
-  "apkMd5": "c97d8a5a59f4f9211c53a77bd863b39e",
-  "notes": "2D正俯视去圆光、3D袋口平贴皮圈、去摆球位深绿圆圈印",
+  "versionCode": 57,
+  "versionName": "1.56",
+  "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html?v=57",
+  "htmlMd5": "a8b194065de71ab83981c7a5e7a35f38",
+  "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk?v=57",
+  "apkMd5": "622a5926a6fda3459a0fee7a861952ff",
+  "notes": "3D袋口填满空档不再圆柱凸起、2D写实去卡通",
   "minShellCode": 1,
   "forceApk": false
 }
