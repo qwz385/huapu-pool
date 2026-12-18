@@ -1,11 +1,11 @@
 {
-  "versionCode": 51,
-  "versionName": "1.50",
+  "versionCode": 52,
+  "versionName": "1.51",
   "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html",
-  "htmlMd5": "301806c179445ff703f8377b24beb149",
+  "htmlMd5": "b9462b6c220d7b7fbacccd648edac706",
   "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk",
-  "apkMd5": "d6c7c661065d9e6ea2eec08bd0ec5137",
-  "notes": "3D球桌袋口补齐不漏空、层级齐平；球桌任意位置点击瞄准；辅助线加粗",
+  "apkMd5": "cb86fe704999013553732c0782800a9d",
+  "notes": "3D袋口开口不堵；2D写实重做；球滚动旋转",
   "minShellCode": 1,
   "forceApk": true
 }
