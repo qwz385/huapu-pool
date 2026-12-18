@@ -1,11 +1,11 @@
 {
-  "versionCode": 49,
-  "versionName": "1.48",
+  "versionCode": 50,
+  "versionName": "1.49",
   "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html",
-  "htmlMd5": "e70416d12b43515e3266016445998e1e",
+  "htmlMd5": "96165a1e62775a8fae7d28ebcae26694",
   "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk",
-  "apkMd5": "3f0956f384bd63a593887ae1b1396fb6",
-  "notes": "加载页换宣传图：HuaPu台球大图+进度条",
+  "apkMd5": "f19d88ebd862b14e0686af77a5015899",
+  "notes": "Gemini深查修复：物理子步防穿透、联机防双触发、渲染防护",
   "minShellCode": 1,
   "forceApk": true
 }
