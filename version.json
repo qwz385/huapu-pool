@@ -1,11 +1,11 @@
 {
-  "versionCode": 53,
-  "versionName": "1.52",
-  "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html?v=53",
-  "htmlMd5": "82af47cfb0c584e8212b55df0d8ba826",
-  "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk?v=53",
-  "apkMd5": "ca466ccfcf54e7c115d1a02c7d20c108",
-  "notes": "修复自动更新循环，打开只更新一次",
+  "versionCode": 54,
+  "versionName": "1.53",
+  "htmlUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/index.html?v=54",
+  "htmlMd5": "28ce04a2f035cf6050a16abf84802f8e",
+  "apkUrl": "https://raw.githubusercontent.com/qwz385/huapu-pool/main/huapu-pool.apk?v=54",
+  "apkMd5": "8faff98a5de6abe975208a010683f5cd",
+  "notes": "2D写实去卡通、3D袋口下陷贴合、白球红点加大",
   "minShellCode": 1,
   "forceApk": false
 }
